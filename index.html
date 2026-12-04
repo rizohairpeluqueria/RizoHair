@@ -39,7 +39,7 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
 .btn.solid{background:var(--neon);color:var(--bg)}
 .btn:hover{box-shadow:0 0 30px rgba(255,201,77,.5)}
 .hero{position:relative;min-height:100svh;display:grid;align-content:center;text-align:center;padding:90px 0 60px;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(img/g10.jpg) center/cover;opacity:.32;filter:saturate(.8)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(g10.jpg) center/cover;opacity:.32;filter:saturate(.8)}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 40%,rgba(19,16,13,.1),var(--bg) 80%),linear-gradient(transparent 60%,var(--bg))}
 .sign{font:400 clamp(4.6rem,22vw,11rem)/.88 Italiana,serif;color:var(--neon);text-shadow:0 0 6px #fff4cf,0 0 24px var(--glow),0 0 70px rgba(255,201,77,.55);animation:on 2.2s steps(1,end) both}
 .sign span{display:block}
@@ -135,20 +135,20 @@ section{padding:110px 0}}
 <section id="cortes" style="padding-left:0;padding-right:0"><div class="wrap"><h2>Cortes y color</h2><p class="lead">Trabajos del salón. Tocá una foto para verla en grande y deslizá para ver más.</p></div>
 <div class="chips" role="group" aria-label="Filtrar"><button class="chip" aria-pressed="true" data-f="all">Todos</button><button class="chip" aria-pressed="false" data-f="rubios">Rubios</button><button class="chip" aria-pressed="false" data-f="rizos">Rizos</button><button class="chip" aria-pressed="false" data-f="color">Color</button><button class="chip" aria-pressed="false" data-f="lisos">Lisos</button><button class="chip" aria-pressed="false" data-f="ellos">Ellos</button></div>
 <div class="car" id="car">
-<button class="card" data-c="rubios,lisos"><img src="img/g01.jpg" alt="Rubio liso con brillo" loading="lazy" width="840" height="1120"><span>Rubio liso</span></button>
-<button class="card" data-c="rubios,lisos"><img src="img/g02.jpg" alt="Rubio platino" loading="lazy" width="840" height="1120"><span>Rubio platino</span></button>
-<button class="card" data-c="rubios"><img src="img/g03.jpg" alt="Rubio largo de espalda" loading="lazy" width="840" height="1120"><span>Rubio</span></button>
-<button class="card" data-c="rizos"><img src="img/g04.jpg" alt="Rulos largos y definidos" loading="lazy" width="840" height="1120"><span>Rulos largos</span></button>
-<button class="card" data-c="rizos,rubios"><img src="img/g05.jpg" alt="Rulos rubios con volumen" loading="lazy" width="840" height="1120"><span>Rulos rubios</span></button>
-<button class="card" data-c="rizos"><img src="img/g06.jpg" alt="Rulos oscuros definidos" loading="lazy" width="840" height="1120"><span>Rulos</span></button>
-<button class="card" data-c="color"><img src="img/g07.jpg" alt="Ondas con luces claras" loading="lazy" width="840" height="1120"><span>Ondas con luces</span></button>
-<button class="card" data-c="color,lisos"><img src="img/g08.jpg" alt="Castaño con reflejos" loading="lazy" width="840" height="1120"><span>Castaño</span></button>
-<button class="card" data-c="lisos"><img src="img/g09.jpg" alt="Liso oscuro brillante" loading="lazy" width="840" height="1120"><span>Liso oscuro</span></button>
-<button class="card" data-c="lisos"><img src="img/g10.jpg" alt="Liso negro bajo el neón" loading="lazy" width="840" height="1120"><span>Liso negro</span></button>
-<button class="card" data-c="ellos"><img src="img/m1.jpg" alt="Corte de hombre con degradé" loading="lazy" width="840" height="1120"><span>Corte y degradé</span></button>
-<button class="card" data-c="ellos"><img src="img/m2.jpg" alt="Cliente en el salón" loading="lazy" width="840" height="1120"><span>Ellos</span></button>
-<button class="card" data-c="ellos"><img src="img/m3.jpg" alt="Corte y perfilado de barba" loading="lazy" width="840" height="1120"><span>Barba</span></button>
-<button class="card" data-c="ellos"><img src="img/m4.jpg" alt="Corte de hombre con rulos" loading="lazy" width="840" height="1120"><span>Rulos corto</span></button>
+<button class="card" data-c="rubios,lisos"><img src="g01.jpg" alt="Rubio liso con brillo" loading="lazy" width="840" height="1120"><span>Rubio liso</span></button>
+<button class="card" data-c="rubios,lisos"><img src="g02.jpg" alt="Rubio platino" loading="lazy" width="840" height="1120"><span>Rubio platino</span></button>
+<button class="card" data-c="rubios"><img src="g03.jpg" alt="Rubio largo de espalda" loading="lazy" width="840" height="1120"><span>Rubio</span></button>
+<button class="card" data-c="rizos"><img src="g04.jpg" alt="Rulos largos y definidos" loading="lazy" width="840" height="1120"><span>Rulos largos</span></button>
+<button class="card" data-c="rizos,rubios"><img src="g05.jpg" alt="Rulos rubios con volumen" loading="lazy" width="840" height="1120"><span>Rulos rubios</span></button>
+<button class="card" data-c="rizos"><img src="g06.jpg" alt="Rulos oscuros definidos" loading="lazy" width="840" height="1120"><span>Rulos</span></button>
+<button class="card" data-c="color"><img src="g07.jpg" alt="Ondas con luces claras" loading="lazy" width="840" height="1120"><span>Ondas con luces</span></button>
+<button class="card" data-c="color,lisos"><img src="g08.jpg" alt="Castaño con reflejos" loading="lazy" width="840" height="1120"><span>Castaño</span></button>
+<button class="card" data-c="lisos"><img src="g09.jpg" alt="Liso oscuro brillante" loading="lazy" width="840" height="1120"><span>Liso oscuro</span></button>
+<button class="card" data-c="lisos"><img src="g10.jpg" alt="Liso negro bajo el neón" loading="lazy" width="840" height="1120"><span>Liso negro</span></button>
+<button class="card" data-c="ellos"><img src="m1.jpg" alt="Corte de hombre con degradé" loading="lazy" width="840" height="1120"><span>Corte y degradé</span></button>
+<button class="card" data-c="ellos"><img src="m2.jpg" alt="Cliente en el salón" loading="lazy" width="840" height="1120"><span>Ellos</span></button>
+<button class="card" data-c="ellos"><img src="m3.jpg" alt="Corte y perfilado de barba" loading="lazy" width="840" height="1120"><span>Barba</span></button>
+<button class="card" data-c="ellos"><img src="m4.jpg" alt="Corte de hombre con rulos" loading="lazy" width="840" height="1120"><span>Rulos corto</span></button>
 </div>
 <div class="ctl"><button id="pv" aria-label="Anterior">←</button><button id="nx" aria-label="Siguiente">→</button></div>
 <p class="hint">Deslizá →</p></section>
@@ -156,23 +156,23 @@ section{padding:110px 0}}
 <section id="servicios" class="about"><div class="wrap"><h2>Servicios</h2>
 <p class="lead">Tocá un servicio para ver más. Turnos y valores por WhatsApp.</p>
 <div class="acc">
-<div class="item"><button aria-expanded="false"><h3>Ellos</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="img/m1.jpg" alt="" loading="lazy"><div><p>Cortes de hombre.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
-<div class="item"><button aria-expanded="false"><h3>Ustedes</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="img/g07.jpg" alt="" loading="lazy"><div><p>Cortes, color y peinados.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
-<div class="item"><button aria-expanded="false"><h3>Rubios</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="img/g01.jpg" alt="" loading="lazy"><div><p>Decoloración y color rubio.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
-<div class="item"><button aria-expanded="false"><h3>Rizos</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="img/g04.jpg" alt="" loading="lazy"><div><p>Corte y cuidado para rulos.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
-<div class="item"><button aria-expanded="false"><h3>Tratamientos</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="img/g08.jpg" alt="" loading="lazy"><div><p>Tratamientos capilares con Alfaparf Milano Pro.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
+<div class="item"><button aria-expanded="false"><h3>Ellos</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="m1.jpg" alt="" loading="lazy"><div><p>Cortes de hombre.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
+<div class="item"><button aria-expanded="false"><h3>Ustedes</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="g07.jpg" alt="" loading="lazy"><div><p>Cortes, color y peinados.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
+<div class="item"><button aria-expanded="false"><h3>Rubios</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="g01.jpg" alt="" loading="lazy"><div><p>Decoloración y color rubio.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
+<div class="item"><button aria-expanded="false"><h3>Rizos</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="g04.jpg" alt="" loading="lazy"><div><p>Corte y cuidado para rulos.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
+<div class="item"><button aria-expanded="false"><h3>Tratamientos</h3><i class="plus"></i></button><div class="pan"><div><div class="in"><img src="g08.jpg" alt="" loading="lazy"><div><p>Tratamientos capilares con Alfaparf Milano Pro.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
 <div class="item"><button aria-expanded="false"><h3>Chair Rental</h3><i class="plus"></i></button><div class="pan"><div><div class="in noimg"><div><p>Alquiler de sillón para estilistas.</p><a href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Consultar</a></div></div></div></div></div>
 </div></div></section>
 
 <section id="nosotros"><div class="wrap cols">
 <div><h2>Un salón con onda</h2><p class="lead">Rizo Hair es una peluquería de Bernal que trabaja con Alfaparf Milano Pro. En el salón hay café, música y mucha charla.</p>
-<div class="photo" style="margin-top:26px"><img src="img/cafe.jpg" alt="Café y secador sobre la mesa de trabajo" loading="lazy"></div>
+<div class="photo" style="margin-top:26px"><img src="cafe.jpg" alt="Café y secador sobre la mesa de trabajo" loading="lazy"></div>
 </div>
 <ul class="facts"><li><b>Alfaparf Milano Pro</b><span>Línea profesional con la que trabaja el salón.</span></li><li><b>Bernal</b><span>Avenida San Martín 180, Buenos Aires 1876.</span></li><li><b>Turnos</b><span>Por mensaje directo en Instagram o por WhatsApp.</span></li></ul></div></section>
 
-<section id="eventos"><div class="wrap cols"><div><h2>Eventos</h2><p class="lead">Rizo Hair también organiza encuentros fuera del sillón. El último fue <b>Entre platos y discos</b>: DJ set, comida y tragos en Bernal centro. Ya hubo varios anteriores.</p></div><div class="photo" style="aspect-ratio:3/4;max-width:420px"><img src="img/evento.jpg" alt="Flyer del evento Entre platos y discos" loading="lazy"></div></div></section>
+<section id="eventos"><div class="wrap cols"><div><h2>Eventos</h2><p class="lead">Rizo Hair también organiza encuentros fuera del sillón. El último fue <b>Entre platos y discos</b>: DJ set, comida y tragos en Bernal centro. Ya hubo varios anteriores.</p></div><div class="photo" style="aspect-ratio:3/4;max-width:420px"><img src="evento.jpg" alt="Flyer del evento Entre platos y discos" loading="lazy"></div></div></section>
 <section id="salon" class="about"><div class="wrap"><h2>El salón</h2><p class="lead">Bernal, Avenida San Martín 180. Trabajamos con Alfaparf Milano Pro.</p>
-<div class="strip"><img src="img/fachada.jpg" alt="Fachada de Rizo Hair" loading="lazy"><img src="img/sala.jpg" alt="Sillones del salón" loading="lazy"><img src="img/mural.jpg" alt="Pintando el logo en la pared" loading="lazy"><img src="img/staff.jpg" alt="Equipo de Rizo Hair frente al neón" loading="lazy"><img src="img/prod.jpg" alt="Producto Alfaparf Milano Pro" loading="lazy"></div></div></section>
+<div class="strip"><img src="fachada.jpg" alt="Fachada de Rizo Hair" loading="lazy"><img src="sala.jpg" alt="Sillones del salón" loading="lazy"><img src="mural.jpg" alt="Pintando el logo en la pared" loading="lazy"><img src="staff.jpg" alt="Equipo de Rizo Hair frente al neón" loading="lazy"><img src="prod.jpg" alt="Producto Alfaparf Milano Pro" loading="lazy"></div></div></section>
 <section id="contacto" class="about"><div class="wrap cols">
 <div><h2>Pedí tu turno</h2><p class="lead">Escribinos por WhatsApp o por mensaje directo en Instagram.</p>
 <p><a class="btn solid" href="https://wa.me/message/QZAFBHWOSHWCL1" target="_blank" rel="noopener">Abrir WhatsApp</a></p>
